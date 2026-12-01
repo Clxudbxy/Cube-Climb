@@ -8,6 +8,7 @@ TagManager:
   - wall
   - coin
   - danger
+  - enemy
   layers:
   - Default
   - TransparentFX

@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
+using UnityEngine.SceneManagement;
+
 
 public class playerMovement : MonoBehaviour
 {
@@ -102,6 +104,11 @@ public class playerMovement : MonoBehaviour
         {
             TakeDamage(enemyDamage);
         }
+
+        if (other.CompareTag("Finish"))
+        {
+            SceneManager.LoadScene("Win");
+        }
     }
 
     public void TakeDamage(int amount)
@@ -115,7 +122,7 @@ public class playerMovement : MonoBehaviour
 
         if (currentHealth <= 0)
         {
-            Debug.Log("Player defeated!");
+            SceneManager.LoadScene("Death");
         }
     }
 

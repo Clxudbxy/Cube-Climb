@@ -15,6 +15,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Level2.unity
     guid: 5fad4f95067fe454e915450cd31439d3
   - enabled: 1
+    path: Assets/Scenes/LevelSelect.unity
+    guid: 44df621da105fb24d99c26f05846fa83
+  - enabled: 1
     path: Assets/Scenes/Death.unity
     guid: e78c198ed914c6346b3d486aafc85950
   - enabled: 1
